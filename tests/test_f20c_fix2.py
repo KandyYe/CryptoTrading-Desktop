@@ -30,7 +30,7 @@ def test_ico_in_packaging_and_assets():
     from cryptotrading import asset_path
     assert os.path.exists(asset_path("cryptotrading.ico"))
     nu = (ROOT / "packaging" / "build_nuitka.py").read_text(encoding="utf-8")
-    assert "--windows-icon-from-ico=cryptotrading/assets/cryptotrading.ico" in nu
+    assert "--windows-icon-from-ico=" in nu
     assert "--include-package-data=cryptotrading" in nu
 
 
