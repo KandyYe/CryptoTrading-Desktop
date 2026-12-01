@@ -1,0 +1,24 @@
+CryptoTrading Desktop
+Copyright (C) 2026 KandyYe <kandy.ye@outlook.com>
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See the LICENSE file for the full text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE.
+
+Third-party components (installed via requirements.txt, not bundled in source):
+  PySide6 / Qt for Python ........ LGPL-3.0
+  PySide6-Fluent-Widgets ......... GPL-3.0
+  pyqtgraph ...................... MIT
+  qasync ......................... BSD-2-Clause
+  numpy, pandas .................. BSD-3-Clause
+  aiohttp ........................ Apache-2.0
+  websockets ..................... BSD-3-Clause
+  cryptography ................... Apache-2.0 OR BSD-3-Clause
+  hyperliquid-python-sdk ......... MIT
+  tzdata ......................... Apache-2.0
+  segno .......................... BSD-3-Clause

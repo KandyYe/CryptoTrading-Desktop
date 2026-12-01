@@ -1,0 +1,4 @@
+# Windows 打包工具（在 requirements.txt 之上安装）
+nuitka>=2.4
+ordered-set>=4.1
+zstandard>=0.22

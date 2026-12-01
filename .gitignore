@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.build/
+*.dist/
+.venv/
+venv/
+# 本地配置/数据/密钥：绝不提交
+config.json
+*.db
+*.sqlite
+secrets/
+*.key
+.env
+.pytest_cache/
+data/
+dist-nuitka/
+dist-release/
+.venv-build/
+cryptotrading/_build_flags.py
